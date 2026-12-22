@@ -1,0 +1,1 @@
+{"log":{"loglevel":"warning"},"inbounds":[{"port":PORT_PLACEHOLDER,"protocol":"vless","settings":{"clients":[{"id":"64a9c0d6-e882-4e23-a66e-a24d6fcd40c0"}],"decryption":"none"},"streamSettings":{"network":"ws","wsSettings":{"path":"/ws"}}}],"outbounds":[{"protocol":"freedom"}]}
